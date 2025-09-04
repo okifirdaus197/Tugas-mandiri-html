@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Biodata Saya</h1>
+    <table border="1">
+       <tr> 
+        <th><strong>No</strong></th>
+        <th>nama</th>
+        <th>tempat tanggal lahir</th>
+        <th>alamat</th>
+        <th>nomer tlp</th>
+       </tr>
+       <tr> 
+        <th>1</th>
+        <th>oki</th>
+        <th>nganjuk. 5 juli 2008</th>
+        <th>berbek ds.mlilir</th>
+        <th>085745679361</th>
+       </tr>
+       <tr> 
+        <th>2</th>
+        <th>agus</th>
+        <th>nganjuk.1 agustus 2008</th>
+        <th>jatirejo</th>
+        <th>083834225330</th>
+       </tr>
+       <tr> 
+        <th>3</th>
+        <th>feryy</th>
+        <th>kediri. 30 januari 2009</th>
+        <th>alamat</th>
+        <th>085336730084</th>
+       </tr>
+       
+    </table>
+
+    <h1>formulir feedback</h1>
+    <form action="/submit-form" method="post">
+        <label for="nama"><strong>NAMA LENGKAP</strong></label><br>
+        <input type="text" id="nama" name="nama" placeholder="Mochammad Oki Lilfir Daus"><br><br>
+<label for="email">Email</label><br>
+<input type="email" id="email"name email  placeholder="okifirdaus197@gmail.com"><br><br>
+<label for="komentar">komentar/saran anda</label><br>
+<textarea name="komentar" id="komentar"></textarea><br><br>
+<input type="radio" id="puas_tidak" name="puas" value="tidak">
+<label for="puas_tidak">tidak</label><br><br>
+<p>topik yang ingin di pelajari berikutnya:</p>
+<input type="checkbox" id="HTML" name="topik" value="HTML">
+<label for="HTML">HTML</label><br>
+<input type="checkbox" id="css" name="topik" value="css">
+<label for="css">css</label><br>
+<input type="checkbox" id="javascript" name="topik" value="javascript">
+<label for="javascript">javascript</label><br><br>
+<input type="submit" value="kirim feedback">
+</body>
+</html>
